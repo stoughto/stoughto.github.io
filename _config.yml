@@ -1,21 +1,19 @@
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-baseurl: "" # the subpath of your site, e.g. /blog
-title: "Chris Stoughton" # the name of your site, e.g. ACME Corp.
+title: "Chris Stoughton"
+description: "Cosmic Dr. Chris — astronomer, particle physicist, and guide to the Universe. Cruise lectures, presentations, and schedule."
+url: "https://chrisstoughton.com"
+baseurl: ""
+lang: "en"
 
+# Legacy presentation collection kept in the repo for reference;
+# the public catalog now lives in _data/talks.yml.
 collections:
   presentations:
-    output: true
+    output: false
 
-include:
-  - js
-
-lsi: false
 safe: true
 source: .
 incremental: false
 highlighter: rouge
-gist:
-  noscript: false
 kramdown:
   math_engine: mathjax
-  syntax_highlighter: rouge  
+  syntax_highlighter: rouge

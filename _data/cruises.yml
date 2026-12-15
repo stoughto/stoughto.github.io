@@ -1,0 +1,189 @@
+- itinerary: Norway's Famous Fjords
+  ship: Star Legend
+  cruiseLine: Windstar
+  startDate: '2025-06-10'
+  endDate: '2025-06-20'
+  embark: Edinburgh
+  ports: Edinburgh → Copenhagen
+  lectures: Edvard Grieg – Music of Earth and Sky; Nordic Constellations and Lore; Fjords, Fossils, and
+    Fire — Norway’s Dramatic Geology; Nordic Cosmology and Modern Science; Einstein’s Copenhagen Problem
+    – Gravity and the Quantum Divide; What's Up with Pluto
+  link: ''
+  status: confirmed
+- itinerary: Song of Polynesia
+  ship: Regatta
+  cruiseLine: Oceania
+  startDate: '2025-10-15'
+  endDate: '2025-11-02'
+  embark: Papeete
+  ports: Papeete → Los Angeles
+  lectures: 'Paul Gauguin: Myths and Realities of Tahiti; Nature’s Compass: The Sea and the Night Sky;
+    Stories in the Sky: Pacific Island Star Legends; Rivers in the Ocean: Currents, Tides, and Winds;
+    Lava and Legend: Volcanoes of the Pacific; What''s Up with Pluto; Mt. Wilson to Mauna Kea: Expanding
+    Our Universe; The Pacific as a Human Highway: Migration and Discovery'
+  link: ''
+  status: confirmed
+- itinerary: Canary Island Idyll
+  ship: Wind Star
+  cruiseLine: Windstar
+  startDate: '2026-01-09'
+  endDate: '2026-01-19'
+  embark: Santa Cruz de Tenerife
+  ports: Round trip from Santa Cruz de Tenerife
+  lectures: 'Star Whisperers: The Lost Astronomical Wisdom of the Canary Islands'' First People; Ancient
+    Sailors? Origins of Canary Islands'' First Civilization; Last Stop Before History: How the Canary
+    Islands Launched the Age of Discovery; Volcanic Wonders: Exploring the Canary Islands'' Dramatic Landscapes;
+    Island of Stars: Europe''s Window to the Universe; What''s Up With Pluto?'
+  link: ''
+  status: confirmed
+- itinerary: Canary Island Idyll
+  ship: Wind Star
+  cruiseLine: Windstar
+  startDate: '2026-01-19'
+  endDate: '2026-01-29'
+  embark: Santa Cruz de Tenerife
+  ports: Round trip from Santa Cruz de Tenerife
+  lectures: 'Star Whisperers: The Lost Astronomical Wisdom of the Canary Islands'' First People; Ancient
+    Sailors? Origins of Canary Islands'' First Civilization; Last Stop Before History: How the Canary
+    Islands Launched the Age of Discovery; Volcanic Wonders: Exploring the Canary Islands'' Dramatic Landscapes;
+    Island of Stars: Europe''s Window to the Universe; What''s Up With Pluto?'
+  link: ''
+  status: confirmed
+- itinerary: Melanesian Marvels
+  ship: Riviera
+  cruiseLine: Oceania
+  startDate: '2026-02-22'
+  endDate: '2026-03-15'
+  embark: Benoa (Bali)
+  ports: Benoa (Bali) → Sydney
+  lectures: 'Oceans Have Motions; Southern Constellations; The Moons of Jupiter: Future Visits?; What’s
+    Up with Pluto?; Inside Our Living Star, the Sun; Finding Your Way at Sea; Revolutionary Map of the
+    Universe; Video Map of the Universe from Chile; James Webb Space Telescope: Glorious!'
+  link: ''
+  status: confirmed
+- itinerary: Treasures of Southern Spain & Morocco
+  ship: Wind Spirit
+  cruiseLine: Windstar
+  startDate: '2026-04-12'
+  endDate: '2026-04-22'
+  embark: Málaga
+  ports: Málaga → Barcelona
+  lectures: 'Phoenician Masters of the Sea: How Ancient Navigators Opened the Mediterranean; Treasure
+    Coasts: The Geology Behind Spain''s Historic Wealth; Cave Paintings: 40,000 Years of Human Settlement
+    in Eastern Spain; Spain''s Window to the Stars; Antoni Gaudí and His Architectural Legacy'
+  link: ''
+  status: confirmed
+- itinerary: Classic Italy & Dalmatian Coast
+  ship: Wind Surf
+  cruiseLine: Windstar
+  startDate: '2026-05-04'
+  endDate: '2026-05-13'
+  embark: Rome
+  ports: Rome → Venice
+  lectures: 'Heroes, Hunters & the Heavenly Zoo; Volcanic Visions — Vesuvius and Etna; Illyrians vs. Romans
+    in the Bay of Kotor; Dubrovnik — Astronomy and Earthquakes on the Dalmatian Coast; Diocletian''s Palace
+    in Split: Astrology and Power; Tides and Time — Venice''s Argument with the Water and the Sky'
+  link: ''
+  status: confirmed
+- itinerary: Adriatic Icons & Venetian Treasures
+  ship: Wind Surf
+  cruiseLine: Windstar
+  startDate: '2026-09-10'
+  endDate: '2026-09-19'
+  embark: Venice
+  ports: Venice, Rovinj, Zadar, Hvar, Dubrovnik (overnight), Kotor, Piran, Venice
+  lectures: 'The Roman Riviera; Dubrovnik — Astronomy and Earthquakes on the Dalmatian Coast; The Pirate
+    Queen of Kotor; Giuseppe Tartini: From Piran; Tides and Time — Venice''s Argument with the Water and
+    the Sky'
+  link: ''
+  status: confirmed
+- itinerary: Western Europe Passage
+  ship: Sun Princess
+  cruiseLine: Princess
+  startDate: '2026-11-06'
+  endDate: '2026-11-15'
+  embark: Santa Cruz de Tenerife
+  ports: Santa Cruz de Tenerife → Fort Lauderdale (joined the Barcelona → Fort Lauderdale voyage at Tenerife)
+  lectures: 'From Treasure Island to the Edge of the Universe; Columbus: Experience or Lucky Astronomy?;
+    Myths and Heroes of the Sky; What''s Up with Pluto?; Excursions to the Moons of Jupiter; Mysteries
+    of the Sun; People Mapping the Universe; Oppenheimer: The Man, the Movie, the Universe'
+  link: ''
+  status: confirmed
+- itinerary: Grand Mediterranean Odyssey
+  ship: Island Princess
+  cruiseLine: Princess
+  startDate: '2026-11-16'
+  endDate: '2026-11-25'
+  embark: Las Palmas, Gran Canaria
+  ports: Las Palmas, Gran Canaria → Fort Lauderdale (joined the roundtrip Fort Lauderdale voyage at Las
+    Palmas)
+  lectures: 'From Treasure Island to the Edge; Columbus; Myths and Heroes of the Sky; What''s Up With
+    Pluto?; Excursions to the Moons; Mysteries of the Sun; People Mapping the Universe; Oppenheimer: The
+    Man, the Movie, the Universe'
+  link: ''
+  status: confirmed
+- itinerary: Hidden Gems of the Canary Islands & Madeira
+  ship: Wind Spirit
+  cruiseLine: Windstar
+  startDate: '2027-01-06'
+  endDate: '2027-01-16'
+  embark: Santa Cruz de Tenerife
+  ports: 'Santa Cruz de Tenerife round trip: Lanzarote, Funchal (overnight), Porto Santo, San Sebastian
+    de La Gomera, El Hierro, Santa Cruz de La Palma'
+  lectures: 'The Man Who Saved Lanzarote; La Palma on Fire; Madeira: The Island That Changed the World;
+    The Six Women of Christopher Columbus; Longitude, Lava, and Light; Above the Clouds: Europe''s Window
+    to the Universe; Ghost Limb and Dragon Tree; Spain''s Renaissance Spy; Beyond the Pillars of Hercules;
+    Rivers in Oceans; Before Columbus: Spain''s First Atlantic Conquest; Legends in the Sky; Phoenician
+    Masters of the Seas; That Old Home: Cádiz'
+  link: https://www.windstarcruises.com/tour-details/SCTSCT10D3/mediterranean/santa-cruz-de-tenerife-to-santa-cruz-de-tenerife/10-day-hidden-gems-of-the-canary-islands-and-madeira/?pkgid=1034642
+  status: confirmed
+- itinerary: Hidden Gems of the Canary Islands & Madeira
+  ship: Wind Spirit
+  cruiseLine: Windstar
+  startDate: '2027-01-16'
+  endDate: '2027-01-26'
+  embark: Santa Cruz de Tenerife
+  ports: 'Santa Cruz de Tenerife round trip: Santa Cruz de La Palma, El Hierro, San Sebastian de La Gomera,
+    Porto Santo, Funchal (overnight), Lanzarote'
+  lectures: 'The Man Who Saved Lanzarote; La Palma on Fire; Madeira: The Island That Changed the World;
+    The Six Women of Christopher Columbus; Longitude, Lava, and Light; Above the Clouds: Europe''s Window
+    to the Universe; Ghost Limb and Dragon Tree; Spain''s Renaissance Spy; Beyond the Pillars of Hercules;
+    Rivers in Oceans; Before Columbus: Spain''s First Atlantic Conquest; Legends in the Sky; Phoenician
+    Masters of the Seas; That Old Home: Cádiz'
+  link: https://www.windstarcruises.com/tour-details/SCTSCT10D3/mediterranean/santa-cruz-de-tenerife-to-santa-cruz-de-tenerife/10-day-hidden-gems-of-the-canary-islands-and-madeira/?pkgid=1034643
+  status: confirmed
+- itinerary: The Colorful Canary Islands
+  ship: Wind Spirit
+  cruiseLine: Windstar
+  startDate: '2027-01-26'
+  endDate: '2027-02-05'
+  embark: Santa Cruz de Tenerife
+  ports: Santa Cruz de Tenerife → Las Palmas (overnight), San Sebastian de La Gomera, Santa Cruz de La
+    Palma, Funchal → Cádiz
+  lectures: 'The Man Who Saved Lanzarote; La Palma on Fire; Madeira: The Island That Changed the World;
+    The Six Women of Christopher Columbus; Longitude, Lava, and Light; Above the Clouds: Europe''s Window
+    to the Universe; Ghost Limb and Dragon Tree; Spain''s Renaissance Spy; Beyond the Pillars of Hercules;
+    Rivers in Oceans; Before Columbus: Spain''s First Atlantic Conquest; Legends in the Sky; Phoenician
+    Masters of the Seas; That Old Home: Cádiz'
+  link: ''
+  status: confirmed
+- itinerary: Classic Italy & Dalmatian Coast
+  ship: Wind Spirit
+  cruiseLine: Windstar
+  startDate: '2027-10-05'
+  endDate: '2027-10-14'
+  embark: Venice
+  ports: Venice → Civitavecchia (Rome)
+  lectures: ''
+  link: https://www.windstarcruises.com/tour-details/VCECVV9D/mediterranean/venice-to-civitavecchia/9-day-classic-italy-and-dalmatian-coast/?pkgid=1047595
+  status: tentative
+- itinerary: Moroccan Magic, Spanish Sizzle
+  ship: Wind Spirit
+  cruiseLine: Windstar
+  startDate: '2027-10-30'
+  endDate: '2027-11-09'
+  embark: Málaga
+  ports: Málaga → Santa Cruz de Tenerife
+  lectures: ''
+  link: ''
+  status: tentative
